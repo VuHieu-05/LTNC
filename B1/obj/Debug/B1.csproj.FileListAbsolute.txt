@@ -1,0 +1,7 @@
+D:\BT lập trình nâng cao\B1\bin\Debug\B1.exe.config
+D:\BT lập trình nâng cao\B1\bin\Debug\B1.exe
+D:\BT lập trình nâng cao\B1\bin\Debug\B1.pdb
+D:\BT lập trình nâng cao\B1\obj\Debug\B1.csproj.AssemblyReference.cache
+D:\BT lập trình nâng cao\B1\obj\Debug\B1.csproj.CoreCompileInputs.cache
+D:\BT lập trình nâng cao\B1\obj\Debug\B1.exe
+D:\BT lập trình nâng cao\B1\obj\Debug\B1.pdb

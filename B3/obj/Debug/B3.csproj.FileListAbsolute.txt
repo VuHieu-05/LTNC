@@ -1,0 +1,8 @@
+D:\BT lập trình nâng cao\B3\bin\Debug\B3.exe.config
+D:\BT lập trình nâng cao\B3\bin\Debug\B3.exe
+D:\BT lập trình nâng cao\B3\bin\Debug\B3.pdb
+D:\BT lập trình nâng cao\B3\obj\Debug\B3.csproj.AssemblyReference.cache
+D:\BT lập trình nâng cao\B3\obj\Debug\B3.csproj.CoreCompileInputs.cache
+D:\BT lập trình nâng cao\B3\obj\Debug\B3.exe
+D:\BT lập trình nâng cao\B3\obj\Debug\B3.pdb
+D:\BT lập trình nâng cao\B3\obj\Debug\B3.exe.config
